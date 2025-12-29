@@ -1,0 +1,7 @@
+{
+  "name": "LaLaHair studio AI - Smart Hair Stylist & Promotion Hub",
+  "description": "A premium AI-powered salon assistant for hair consultation, style planning, and online promotion. Help clients find their perfect look through intelligent design suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
